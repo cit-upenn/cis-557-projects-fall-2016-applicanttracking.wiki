@@ -58,4 +58,4 @@
 
 * **Sample Call:**
 
-  `curl -XPOST -H 'Content-Type: application/json' -d '{"start": "2016-11-15", "end_date": "2016-11-15", "current": true, "degree": "Bachelor's", "school": "University of Pennsylvania", "gpa": 3.12, "major": "Computer Science", "minor": "N/A", "user_id": 2 }' 'http://cis557-chenjr95.c9users.io:8080/educations.json'`
+  `curl -XPOST -H 'Content-Type: application/json' -d '{ "start": "2016-11-15", "end_date": "2016-11-15", "current": true, "degree": "Bachelor's", "school": "University of Pennsylvania", "gpa": 3.12, "major": "Computer Science", "minor": "N/A", "user_id": 2}' 'http://cis557-chenjr95.c9users.io:8080/educations.json'`
