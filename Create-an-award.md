@@ -48,7 +48,7 @@
 ```
 {
     errors: {
-        "dob": ["can't be blank"]
+        "user": ["This user doesn't exist"]
     }
 }
 ```
