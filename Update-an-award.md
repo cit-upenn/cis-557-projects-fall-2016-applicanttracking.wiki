@@ -39,11 +39,11 @@
 ```
 {
     errors: {
-        "dob": ["can't be blank"]
+        "date": ["can't be blank"]
     }
 }
 ```
 
 * **Sample Call:**
 
-  `curl -XPUT -H 'Content-Type: application/json' -d '{"first_name":"james","last_name":"lee"}' 'http://cis557-chenjr95.c9users.io:8080/awards/1.json'`
+  `curl -XPUT -H 'Content-Type: application/json' -d '{"name":"Academy Award","description":"for a great film"}' 'http://cis557-chenjr95.c9users.io:8080/awards/1.json'`
