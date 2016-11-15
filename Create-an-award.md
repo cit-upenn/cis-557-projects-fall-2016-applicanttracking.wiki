@@ -1,0 +1,58 @@
+* **URL**
+
+  `/awards.json`
+
+* **Method:**
+  `POST`
+  
+* **Data Params:**
+
+  * **Request header:** `{"Content-Type" => 'application/json'}`
+  * **Request content:**
+```
+{
+    "name": "Oscars",
+    "description": "an awesome award",
+    "date": "2016-11-06",
+    "user_id": 2,
+}
+```
+
+* **Success Response:**
+  * **Code:** 201 <br />
+  * **Content:** 
+```
+{
+    "id": 3,
+    "first_name": "james",
+    "middle_name": "Smith",
+    "last_name": "lee",
+    "dob": "2016-11-14",
+    "phone": 12354367582,
+    "email": "something@gmail.com",
+    "street_address": "123 sesame st",
+    "city": "sunnyvale",
+    "state": "California",
+    "country": "USA",
+    "zipcode": "12345",
+    "created_at": "2016-11-14T03:03:45.071Z",
+    "updated_at": "2016-11-14T03:03:45.071Z",
+    "submitted": false
+}
+```
+
+* **Error Response:**
+
+  * **Code:** 400 <br />
+    **Content:** 
+```
+{
+    errors: {
+        "dob": ["can't be blank"]
+    }
+}
+```
+
+* **Sample Call:**
+
+  `curl -XPOST -H 'Content-Type: application/json' -d '{ "name": "Oscars", "description": "an awesome award", "date": "2016-11-06", "user_id": 2}' 'http://cis557-chenjr95.c9users.io:8080/awards.json'`
