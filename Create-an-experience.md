@@ -26,21 +26,17 @@
   * **Content:** 
 ```
 {
-    "id": 3,
-    "first_name": "james",
-    "middle_name": "Smith",
-    "last_name": "lee",
-    "dob": "2016-11-14",
-    "phone": 12354367582,
-    "email": "something@gmail.com",
-    "street_address": "123 sesame st",
-    "city": "sunnyvale",
-    "state": "California",
-    "country": "USA",
-    "zipcode": "12345",
-    "created_at": "2016-11-14T03:03:45.071Z",
-    "updated_at": "2016-11-14T03:03:45.071Z",
-    "submitted": false
+    "id": 2,
+    "start": "2016-11-15",
+    "end_date": "2016-11-15",
+    "current": true,
+    "title": "Software Engineering Intern",
+    "company": "Apple",
+    "description": "working on software stuff",
+    "user_id": 2,
+    "created_at": "2016-11-15T23:44:55.803Z",
+    "updated_at": "2016-11-15T23:44:55.803Z",
+    "url": "http://localhost:3000/experiences/2.json"
 }
 ```
 
