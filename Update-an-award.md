@@ -21,21 +21,14 @@
   * **Content:** 
 ```
 {
-    "id": 1,
-    "first_name": "james",
-    "middle_name": "Smith",
-    "last_name": "lee",
-    "dob": "2016-11-14",
-    "phone": 12354367582,
-    "email": "something@gmail.com",
-    "street_address": "123 sesame st",
-    "city": "sunnyvale",
-    "state": "California",
-    "country": "USA",
-    "zipcode": "12345",
-    "created_at": "2016-11-06T20:08:45.758Z",
-    "updated_at": "2016-11-14T02:01:21.106Z",
-    "submitted": false
+    "id": 3,
+    "name": "Academy Award",
+    "description": "for a great film",
+    "date": "2016-11-06",
+    "user_id": 2,
+    "created_at": "2016-11-15T22:43:32.514Z",
+    "updated_at": "2016-11-15T22:43:32.514Z",
+    "url": "http://localhost:3000/awards/3.json"
 }
 ```
 
