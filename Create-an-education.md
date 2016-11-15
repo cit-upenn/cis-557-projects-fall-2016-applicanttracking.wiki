@@ -19,7 +19,7 @@
     "gpa": 1.12,
     "major": "asdf",
     "minor": "asdf",
-    "user_id": 2,
+    "user_id": 2
 }
 ```
 
@@ -28,7 +28,7 @@
   * **Content:** 
 ```
 {
-    "id": 2,
+    "id": 3,
     "start": "2016-11-15",
     "end_date": "2016-11-15",
     "current": true,
@@ -38,9 +38,9 @@
     "major": "asdf",
     "minor": "asdf",
     "user_id": 2,
-    "created_at": "2016-11-15T22:35:48.093Z",
-    "updated_at": "2016-11-15T22:35:48.093Z",
-    "url": "http://localhost:3000/educations/2.json"
+    "created_at": "2016-11-15T23:02:43.297Z",
+    "updated_at": "2016-11-15T23:02:43.297Z",
+    "url": "http://localhost:3000/educations/3.json"
 }
 ```
 
@@ -58,4 +58,4 @@
 
 * **Sample Call:**
 
-  `curl -XPOST -H 'Content-Type: application/json' -d '{"start": "2016-11-15", "end_date": "2016-11-15", "current": true, "degree": "asdf", "school": "asdf", "gpa": 1.12, "major": "asdf", "minor": "asdf", "user_id": 2, }' 'http://cis557-chenjr95.c9users.io:8080/educations.json'`
+  `curl -XPOST -H 'Content-Type: application/json' -d '{"start": "2016-11-15", "end_date": "2016-11-15", "current": true, "degree": "asdf", "school": "asdf", "gpa": 1.12, "major": "asdf", "minor": "asdf", "user_id": 2 }' 'http://cis557-chenjr95.c9users.io:8080/educations.json'`
