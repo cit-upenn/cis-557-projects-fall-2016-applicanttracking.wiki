@@ -33,7 +33,7 @@
 * **Error Response:**
 
   * **Code:** 400 <br />
-    **Content:** `{"errors":"Award doesn't exist"}`
+    **Content:** `{"errors":"Education doesn't exist"}`
 
 * **Sample Call:**
 
