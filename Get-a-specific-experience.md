@@ -1,6 +1,6 @@
 * **URL**
 
-  `/educations/:id.json`
+  `/experiences/:id.json`
 
 * **Method:**
   `GET`
@@ -14,27 +14,25 @@
   * **Content:** 
 ```
 {
-    "id": 4,
+    "id": 1,
     "start": "2016-11-15",
     "end_date": "2016-11-15",
     "current": true,
-    "degree": "Bachelors",
-    "school": "University of Pennsylvania",
-    "gpa": 3.12,
-    "major": "Computer Science",
-    "minor": "N/A",
+    "title": "asdf",
+    "company": "asdf",
+    "description": "asdf",
     "user_id": 2,
-    "created_at": "2016-11-15T23:16:35.869Z",
-    "updated_at": "2016-11-15T23:16:35.869Z",
-    "url": "http://localhost:3000/educations/4.json"
+    "created_at": "2016-11-15T22:36:53.804Z",
+    "updated_at": "2016-11-15T22:36:53.804Z",
+    "url": "http://localhost:3000/experiences/1.json"
 }
 ```
 
 * **Error Response:**
 
   * **Code:** 400 <br />
-    **Content:** `{"errors":"Education doesn't exist"}`
+    **Content:** `{"errors":"Experience doesn't exist"}`
 
 * **Sample Call:**
 
-  `curl -H 'Content-Type: application/json' 'http://cis557-chenjr95.c9users.io:8080/educations/1.json'`
+  `curl -H 'Content-Type: application/json' 'http://cis557-chenjr95.c9users.io:8080/experiences/1.json'`
