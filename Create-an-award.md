@@ -14,7 +14,7 @@
     "name": "Oscars",
     "description": "an awesome award",
     "date": "2016-11-06",
-    "user_id": 2,
+    "user_id": 2
 }
 ```
 
