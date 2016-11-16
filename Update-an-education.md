@@ -43,7 +43,7 @@
 ```
 {
     errors: {
-        "date": ["can't be blank"]
+        "degree": ["can't be blank"]
     }
 }
 ```
