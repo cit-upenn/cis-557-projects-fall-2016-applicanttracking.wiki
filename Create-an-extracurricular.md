@@ -46,7 +46,7 @@
 ```
 {
     errors: {
-        "dob": ["can't be blank"]
+        "position": ["can't be blank"]
     }
 }
 ```
