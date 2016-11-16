@@ -20,14 +20,19 @@
   * **Content:** 
 ```
 {
-    "id": 3,
-    "name": "Academy Award",
-    "description": "for a great film",
-    "date": "2016-11-06",
+    "id": 2,
+    "start": "2016-11-15",
+    "end_date": "2016-11-15",
+    "current": true,
+    "degree": "asdf",
+    "school": "University of Hamberg",
+    "gpa": 1.12,
+    "major": "asdf",
+    "minor": "asdf",
     "user_id": 2,
-    "created_at": "2016-11-15T22:43:32.514Z",
-    "updated_at": "2016-11-15T22:43:32.514Z",
-    "url": "http://localhost:3000/awards/3.json"
+    "created_at": "2016-11-15T22:35:48.093Z",
+    "updated_at": "2016-11-15T22:35:48.093Z",
+    "url": "http://localhost:3000/educations/2.json"
 }
 ```
 
