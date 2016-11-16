@@ -41,7 +41,7 @@
 ```
 {
     errors: {
-        "date": ["can't be blank"]
+        "title": ["can't be blank"]
     }
 }
 ```
