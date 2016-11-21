@@ -23,5 +23,5 @@ updated_at  :datetime         not null
      * must be present
   * **user** 
      * must be present (user_id must be present in users table )
-  * **description **
+  * **description**
      * must be present
