@@ -18,8 +18,8 @@
 
 * **Required Fields/Validations:**
   * **first_name** 
-     * validation: must be present 
+     * must be present 
   * **last_name** 
-     * validation: must be present
+     * must be present
   * **email** 
-     * validation: must be present
+     * must be present
