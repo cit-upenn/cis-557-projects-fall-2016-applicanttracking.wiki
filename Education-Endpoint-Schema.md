@@ -1,4 +1,4 @@
-**EducationSchema**
+**Education Schema**
   
 * **Table name:**
  `educations`
