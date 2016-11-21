@@ -2,7 +2,16 @@
 The wiki is mainly used for documentation of the API / endpoints of the backend. The issues of this project should be used to schedule task and change request.
 
 ## Structure
-Every endpoint is a single page in the wiki.
+Every endpoint is a single page in the wiki, denied in the following topics:
+* Users
+* Award
+* Education
+* Experience
+* Extracurricular
+* Answer
+* Question
+* LinkedIn
+* Admin
 
 ### User
 * Create:  <https://github.com/cit-upenn/cis-557-projects-fall-2016-applicanttracking/wiki/Create-a-user>
