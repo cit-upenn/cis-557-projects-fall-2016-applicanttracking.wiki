@@ -59,7 +59,7 @@ Every endpoint is a single page in the wiki, denied in the following topics:
 
 ### Answers
 * Schema: <https://github.com/cit-upenn/cis-557-projects-fall-2016-applicanttracking/wiki/Answers-Endpoint-Schema>
-* Upload: <https://github.com/cit-upenn/cis-557-projects-fall-2016-applicanttracking/wiki/Answers-Upload-a-video>
+* Upload: <https://github.com/cit-upenn/cis-557-projects-fall-2016-applicanttracking/wiki/Answers-Upload-video>
 
 ### Questions
 * Schema: <https://github.com/cit-upenn/cis-557-projects-fall-2016-applicanttracking/wiki/Questions-Endpoint-Schema>
