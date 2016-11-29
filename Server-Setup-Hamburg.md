@@ -16,5 +16,5 @@ ssh mlab@julius-plehn.com
 ## start command:  
     rails s -b 37.120.188.28 -d
 ## stop command:
-ps x | grep rails  
-kill pid
+    ps x | grep rails  
+    kill pid
