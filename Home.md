@@ -1,6 +1,9 @@
 # Welcome
 The wiki is mainly used for documentation of the API / endpoints of the backend. The issues of this project should be used to schedule task and change request.
 
+## Server
+For the Server setup in Hamburg see <https://github.com/cit-upenn/cis-557-projects-fall-2016-applicanttracking/wiki/Server-Setup-Hamburg>
+
 ## Structure
 Every endpoint is a single page in the wiki, described in the following topics:
 * Users
