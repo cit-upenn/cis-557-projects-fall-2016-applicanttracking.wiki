@@ -24,7 +24,8 @@
 * **Error Response:**
 
   * **Code:** 400 <br />
-    **Content:** `{"errors":"User doesn't exist"}`
+    **Content:** 
+`{"errors":"User doesn't exist"}`
 
  * **Code:** 401 <br />
      **Content:** 
