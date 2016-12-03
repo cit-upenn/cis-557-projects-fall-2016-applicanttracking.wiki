@@ -1,13 +1,19 @@
 * **URL**
 
-  `/answers/:id/upload`
+  `api/v1/answers/:id/upload`
 
 * **Method:**
   `POST`
   
 * **Data Params:**
 
-  * **Request header:** `{"Content-Type" => 'multipart/form-data'}`
+  * **Request header:** 
+     *`{"Content-Type" => 'multipart/form-data'}`
+     * `{"Access-Token" => Oj213oDL5VZrili9kZz21g}`
+     * `{"Client" => 86KT-1rrcsusyUEJj7KdBQ}`
+     * `{"Uid" => john@email.com}`
+     * `{"Token-Type" => Bearer}`
+
   * **Request content:**
 ```
 {
@@ -45,7 +51,17 @@
     }
 }
 ```
+   * **Code:** 401 <br />
+     **Content:** 
+```
+{
+    errors: {
+        ["Authorized users only."]
+    }
+}
+```
+
 
 * **Sample Call:**
 
-  `curl -H 'Content-Type: multipart/form-data' -XPOST -F video=@test.mp4 http://localhost:3000/answers/1/upload'`
+  `curl -XPOST -H 'Content-Type: multipart/form-data' -H 'access-token: Oj213oDL5VZrili9kZz21g' -H 'client: 86KT-1rrcsusyUEJj7KdBQ' -H "uid: john@email.com" -H 'Token-Type: Bearer' -F video=@test.mp4 'https://young-waters-82488.herokuapp.com/api/v1/answers/1/upload'`
