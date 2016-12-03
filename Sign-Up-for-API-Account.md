@@ -21,11 +21,11 @@
   * **Code:** 200 <br />
   * **Relevant Headers:**
 
-* Access-Token: {ACCESS-TOKEN}
-* Token-Type: Bearer
-* Client: {CLIENT-IDENTIFIER}
-* Expiry: 1481941179
-* Uid: john@email.com
+**Access-Token:** EukpweEEOnDryCoxf9Db1w
+**Token-Type:** Bearer
+**Client:** mgS2Vx7G8BjxjZioLA_I9w
+**Expiry:** 1481941179
+**Uid:** john@email.com
 
   * **Content:** 
 ```
