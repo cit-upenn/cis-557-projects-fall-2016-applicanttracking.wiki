@@ -59,7 +59,7 @@
         ["Authorized users only."]
     }
 }
-
+```
 
 * **Sample Call:**
 
