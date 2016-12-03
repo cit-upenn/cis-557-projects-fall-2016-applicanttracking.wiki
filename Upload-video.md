@@ -8,7 +8,7 @@
 * **Data Params:**
 
   * **Request header:** 
-     *`{"Content-Type" => 'multipart/form-data'}`
+     * `{"Content-Type" => 'multipart/form-data'}`
      * `{"Access-Token" => Oj213oDL5VZrili9kZz21g}`
      * `{"Client" => 86KT-1rrcsusyUEJj7KdBQ}`
      * `{"Uid" => john@email.com}`
