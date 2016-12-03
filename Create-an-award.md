@@ -63,4 +63,4 @@
 
 * **Sample Call:**
 
-  `curl -XPOST -H 'Content-Type: application/json' -H 'access-token: Oj213oDL5VZrili9kZz21g' -H 'client: 86KT-1rrcsusyUEJj7KdBQ' -H "uid: john@email.com" -H 'Token-Type: Bearer' -d '{ "name": "Oscars", "description": "an awesome award", "date": "2016-11-06", "user_id": 2}' 'http://cis557-chenjr95.c9users.io:8080/api/v1/awards.json'`
+  `curl -XPOST -H 'Content-Type: application/json' -H 'access-token: Oj213oDL5VZrili9kZz21g' -H 'client: 86KT-1rrcsusyUEJj7KdBQ' -H "uid: john@email.com" -H 'Token-Type: Bearer' -d '{ "name": "Oscars", "description": "an awesome award", "date": "2016-11-06", "user_id": 2}' 'https://young-waters-82488.herokuapp.com/api/v1/awards.json'`
