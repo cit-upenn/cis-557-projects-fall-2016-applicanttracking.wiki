@@ -7,7 +7,13 @@
   
 * **Data Params:**
 
-  * **Request header:** `{"Content-Type" => 'application/json'}`
+  * **Request headers:** 
+      `{"Content-Type" => 'application/json'}`
+      `{"Access-Token" => Oj213oDL5VZrili9kZz21g}`
+      `{"Client" => 86KT-1rrcsusyUEJj7KdBQ}`
+      `{"Uid" => john@email.com}`
+      `{"Token-Type" => Bearer}`
+ 
   * **Request content:**
 ```
 {
@@ -63,4 +69,4 @@
 
 * **Sample Call:**
 
-  `curl -XPOST -H 'Content-Type: application/json' -d '{"first_name": "james", "middle_name": "Smith", "last_name": "lee", "dob": "2016-11-14", "phone": 12354367582, "email": "something@gmail.com", "street_address": "123 sesame st", "city": "sunnyvale", "state": "California", "country": "USA", "zipcode": "12345", "submitted": false}' 'http://cis557-chenjr95.c9users.io:8080/users.json'`
+  `curl -XPOST -H 'Content-Type: application/json' -H 'access-token: Oj213oDL5VZrili9kZz21g' -H 'client: 86KT-1rrcsusyUEJj7KdBQ' -H "uid: john@email.com" -H 'Token-Type: Bearer' -d '{"first_name": "james", "middle_name": "Smith", "last_name": "lee", "dob": "2016-11-14", "phone": 12354367582, "email": "something@gmail.com", "street_address": "123 sesame st", "city": "sunnyvale", "state": "California", "country": "USA", "zipcode": "12345", "submitted": false}' 'http://cis557-chenjr95.c9users.io:8080/users.json'`
