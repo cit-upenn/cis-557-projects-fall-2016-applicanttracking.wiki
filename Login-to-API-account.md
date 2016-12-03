@@ -1,0 +1,54 @@
+* **URL**
+
+  `/api/v1/auth/sign_in/`
+
+* **Method:**
+  `POST`
+  
+* **Data Params:**
+
+  * **Request header:** `{"Content-Type" => 'application/json'}`
+  * **Request content:**
+```
+{
+    "email":"john@email.com", 
+    "password":"123456", 
+}
+```
+
+* **Success Response:**
+  * **Code:** 200 <br />
+  * **Relevant Headers:**
+
+    * **Access-Token:** EukpweEEOnDryCoxf9Db1w
+    * **Token-Type:** Bearer
+    * **Client:** mgS2Vx7G8BjxjZioLA_I9w
+    * **Expiry:** 1481941179
+    * **Uid:** john@email.com
+
+  * **Content:** 
+```
+{
+    "status":"success",
+    "data":{
+              "id":2,
+              "email":"john@email.com",
+              "provider":"email",
+              "uid":"john@email.com"
+            }
+}
+```
+
+* **Error Response:**
+  
+  * **Code:** 401 <br />
+    **Content:** 
+```
+{
+    "errors":["Invalid login credentials. Please try again."]
+}
+```
+
+* **Sample Call:**
+
+  `curl -v -XPOST -H 'Content-Type: application/json' -d '{ "email":"john@email.com", "password":"123456"}' 'http://localhost:3000/api/v1/auth/sign_in'`
