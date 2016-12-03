@@ -35,8 +35,8 @@
 ```
 
 * **Error Response:**
-  Email already in use
-  * **Code:** 422 <br />
+  
+  * **Code:** 422 (Email already in use) <br />
     **Content:** 
 ```
 {
@@ -55,8 +55,8 @@
              }
 }
 ```
-Email already in use
-  * **Code:** 422 <br />
+
+  * **Code:** 422 (Password too short) <br />
     **Content:** 
 ```
 {
