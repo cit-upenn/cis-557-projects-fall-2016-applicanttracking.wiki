@@ -14,7 +14,7 @@
      * `{"Uid" => john@email.com}`
      * `{"Token-Type" => Bearer}`
   * **Request content:**
-```
+  ```
 {
     "start": "2016-11-15",
     "end_date": "2016-11-15",
@@ -24,7 +24,7 @@
     "description": "working on software stuff",
     "user_id": 2
 }
-```
+  ```
 
 * **Success Response:**
   * **Code:** 201 <br />
