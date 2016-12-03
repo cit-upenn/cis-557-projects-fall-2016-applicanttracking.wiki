@@ -1,13 +1,19 @@
 * **URL**
 
-  `/awards.json`
+  `/api/v1/awards.json`
 
 * **Method:**
   `POST`
   
 * **Data Params:**
 
-  * **Request header:** `{"Content-Type" => 'application/json'}`
+  * **Request header:** 
+     * `{"Content-Type" => 'application/json'}`
+     * `{"Access-Token" => Oj213oDL5VZrili9kZz21g}`
+     * `{"Client" => 86KT-1rrcsusyUEJj7KdBQ}`
+     * `{"Uid" => john@email.com}`
+     * `{"Token-Type" => Bearer}`
+ 
   * **Request content:**
 ```
 {
@@ -45,7 +51,16 @@
     }
 }
 ```
+ * **Code:** 401 <br />
+     **Content:** 
+```
+{
+    errors: {
+        ["Authorized users only."]
+    }
+}
+
 
 * **Sample Call:**
 
-  `curl -XPOST -H 'Content-Type: application/json' -d '{ "name": "Oscars", "description": "an awesome award", "date": "2016-11-06", "user_id": 2}' 'http://cis557-chenjr95.c9users.io:8080/awards.json'`
+  `curl -XPOST -H 'Content-Type: application/json' -H 'access-token: Oj213oDL5VZrili9kZz21g' -H 'client: 86KT-1rrcsusyUEJj7KdBQ' -H "uid: john@email.com" -H 'Token-Type: Bearer' -d '{ "name": "Oscars", "description": "an awesome award", "date": "2016-11-06", "user_id": 2}' 'http://cis557-chenjr95.c9users.io:8080/api/v1/awards.json'`
