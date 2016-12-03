@@ -66,8 +66,8 @@
     }
 }
 ```
-  * **Code:** 401 <br />
-    **Content:** 
+   * **Code:** 401 <br />
+     **Content:** 
 ```
 {
     errors: {
