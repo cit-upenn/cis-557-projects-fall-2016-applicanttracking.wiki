@@ -19,27 +19,14 @@
 
 * **Success Response:**
   * **Code:** 200 <br />
-  * **Headers:**
-```
-HTTP/1.1 200 OK 
-X-Frame-Options: SAMEORIGIN
-X-Xss-Protection: 1; mode=block
-X-Content-Type-Options: nosniff
-Access-Token: {ACCESS-TOKEN}
-Token-Type: Bearer
-Client: {CLIENT-IDENTIFIER}
-Expiry: 1481941179
-Uid: john@email.com
-Content-Type: application/json; charset=utf-8
-Etag: W/"0737642df9e0ef4a2009da830e71a3f9"
-Cache-Control: max-age=0, private, must-revalidate
-X-Request-Id: 0fdcdf5a-4b98-4096-a520-d7fab4d86bfc
-X-Runtime: 0.308822
-Server: WEBrick/1.3.1 (Ruby/2.3.1/2016-04-26)
-Date: Sat, 03 Dec 2016 02:19:39 GMT
-Content-Length: 181
-Connection: Keep-Alive
-```
+  * **Relevant Headers:**
+
+*Access-Token: {ACCESS-TOKEN}
+*Token-Type: Bearer
+*Client: {CLIENT-IDENTIFIER}
+*Expiry: 1481941179
+*Uid: john@email.com
+
   * **Content:** 
 ```
 {
