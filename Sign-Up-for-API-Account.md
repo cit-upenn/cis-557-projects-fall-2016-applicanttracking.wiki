@@ -1,0 +1,81 @@
+* **URL**
+
+  `/api/v1/auth/`
+
+* **Method:**
+  `POST`
+  
+* **Data Params:**
+
+  * **Request header:** `{"Content-Type" => 'application/json'}`
+  * **Request content:**
+```
+{
+    "email":"john@email.com", 
+    "password":"123456", 
+    "password_confirmation":"123456"
+}
+```
+
+* **Success Response:**
+  * **Code:** 200 <br />
+  * **Content:** 
+```
+{
+    "status":"success",
+    "data":{
+              "id":3,
+              "email":"ben@email.com",
+              "created_at":"2016-12-03T02:19:38.938Z",
+              "updated_at":"2016-12-03T02:19:39.040Z",
+              "provider":"email",
+              "uid":"ben@email.com"
+           }
+}
+```
+
+* **Error Response:**
+  Email already in use
+  * **Code:** 422 <br />
+    **Content:** 
+```
+{
+    "status":"error",
+    "data": {
+              "id":null,
+              "email":"john@email.com",
+              "created_at":null,
+              "updated_at":null,
+              "provider":"email",
+              "uid":""
+             },
+    "errors":{
+               "email":["already in use"],
+                "full_messages":["Email already in use"]
+             }
+}
+```
+Email already in use
+  * **Code:** 422 <br />
+    **Content:** 
+```
+{
+    "status":"error",
+    "data": {
+              "id":null,
+              "email":"john@email.com",
+              "created_at":null,
+              "updated_at":null,
+              "provider":"email",
+              "uid":""
+             },
+    "errors":{
+               "password":["is too short (minimum is 6 characters)"],
+               "full_messages":["Password is too short (minimum is 6 characters)"]
+             }
+}
+```
+
+* **Sample Call:**
+
+  `curl -v -XPOST -H 'Content-Type: application/json' -d '{ "email":"john@email.com", "password":"123456", "password_confirmation":"123456"}' 'http://localhost:3000/api/v1/auth/'`
