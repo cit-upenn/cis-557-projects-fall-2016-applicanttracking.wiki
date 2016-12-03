@@ -8,11 +8,11 @@
 * **Data Params:**
 
   * **Request headers:** 
-      `{"Content-Type" => 'application/json'}`
-      `{"Access-Token" => Oj213oDL5VZrili9kZz21g}`
-      `{"Client" => 86KT-1rrcsusyUEJj7KdBQ}`
-      `{"Uid" => john@email.com}`
-      `{"Token-Type" => Bearer}`
+     * `{"Content-Type" => 'application/json'}`
+     * `{"Access-Token" => Oj213oDL5VZrili9kZz21g}`
+     * `{"Client" => 86KT-1rrcsusyUEJj7KdBQ}`
+     * `{"Uid" => john@email.com}`
+     * `{"Token-Type" => Bearer}`
  
   * **Request content:**
 ```
