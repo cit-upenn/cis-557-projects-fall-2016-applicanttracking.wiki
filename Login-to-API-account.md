@@ -51,4 +51,4 @@
 
 * **Sample Call:**
 
-  `curl -v -XPOST -H 'Content-Type: application/json' -d '{ "email":"john@email.com", "password":"123456"}' 'http://localhost:3000/api/v1/auth/sign_in'`
+  `curl -v -XPOST -H 'Content-Type: application/json' -d '{"email":"john@email.com", "password":"123456"}' 'http://localhost:3000/api/v1/auth/sign_in'`
