@@ -11,8 +11,8 @@ ssh mlab@julius-plehn.com
 ## refresh version:
     cd cis-557-projects-fall-2016-applicanttracking/
     git pull
-    cd applicanttracking/
     bundle install --path vendor/bundle
+    rake db:schema:load
 ## start command:  
     rails s -b 37.120.188.28 -d
 ## stop command:
