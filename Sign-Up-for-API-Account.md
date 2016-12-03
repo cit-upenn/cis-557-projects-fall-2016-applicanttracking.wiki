@@ -25,11 +25,11 @@ HTTP/1.1 200 OK
 X-Frame-Options: SAMEORIGIN
 X-Xss-Protection: 1; mode=block
 X-Content-Type-Options: nosniff
-Access-Token: EukpweEEOnDryCoxf9Db1w
+Access-Token: {ACCESS-TOKEN}
 Token-Type: Bearer
-Client: mgS2Vx7G8BjxjZioLA_I9w
+Client: {CLIENT-IDENTIFIER}
 Expiry: 1481941179
-Uid: ben@email.com
+Uid: john@email.com
 Content-Type: application/json; charset=utf-8
 Etag: W/"0737642df9e0ef4a2009da830e71a3f9"
 Cache-Control: max-age=0, private, must-revalidate
