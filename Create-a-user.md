@@ -66,6 +66,15 @@
     }
 }
 ```
+ * **Code:** 401 <br />
+    **Content:** 
+```
+{
+    errors: {
+        ["Authorized users only."]
+    }
+}
+```
 
 * **Sample Call:**
 
