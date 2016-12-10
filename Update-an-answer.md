@@ -27,12 +27,13 @@
 ```
 {
     "id": 3,
-    "datatype": "json",
-    "data": "{star:wars}",
-    "user_id": 2,
-    "created_at": "2016-11-15T22:43:32.514Z",
-    "updated_at": "2016-11-15T22:43:32.514Z",
-    "url": "http://localhost:3000/awards/3.json"
+    "text_answer": "this is a test",
+    "data_type": "video",
+    "question_id": 2,
+    "user_id": 1,
+    "created_at": "2016-12-10T23:30:01.551Z",
+    "updated_at": "2016-12-10T23:38:56.546Z",
+    "url": "http://localhost:3000/answers/3.json"
 }
 ```
 
