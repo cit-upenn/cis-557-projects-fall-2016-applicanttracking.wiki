@@ -15,8 +15,10 @@ datatype   :string
 ```
 
 * **Required Fields/Validations:**
-  * **question_type** 
+  * **data** 
      * must be present 
-  * **prompt** 
+  * **datatype** 
      * must be present
+  * **user** 
+     * **user_id** must be present in _users_ table
  
