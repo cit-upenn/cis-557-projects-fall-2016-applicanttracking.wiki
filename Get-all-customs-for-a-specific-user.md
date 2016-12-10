@@ -28,8 +28,8 @@
     "url": "http://localhost:3000/customs/1.json"
 }, {
     "id": 2,
-    "data": "{test:again}",
-    "datatype": "json",
+    "data": "<tag>here<\tag>",
+    "datatype": "html",
     "user_id": 2,
     "created_at": "2016-11-06T20:35:39.354Z",
     "updated_at": "2016-11-06T20:35:39.354Z",
