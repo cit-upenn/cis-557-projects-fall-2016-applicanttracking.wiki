@@ -1,6 +1,6 @@
 * **URL**
 
-  `api/v1/answers/text/:data_type.json`
+  `api/v1/answers/type/:data_type.json`
 
 * **Method:**
   `GET`
