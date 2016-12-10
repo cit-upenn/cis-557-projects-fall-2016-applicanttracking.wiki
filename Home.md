@@ -65,6 +65,7 @@ Every endpoint is a single page in the wiki, described in the following topics:
 * Delete: <https://github.com/cit-upenn/cis-557-projects-fall-2016-applicanttracking/wiki/Delete-a-custom>
 * Get: <https://github.com/cit-upenn/cis-557-projects-fall-2016-applicanttracking/wiki/Get-a-specific-custom>
 * Get_for_user: <https://github.com/cit-upenn/cis-557-projects-fall-2016-applicanttracking/wiki/Get-all-customs-for-a-specific-user>
+* Get_for_user_and_datatype: <https://github.com/cit-upenn/cis-557-projects-fall-2016-applicanttracking/wiki/Get-all-customs-for-a-specific-user-and-datatype>
 * Get_all: <https://github.com/cit-upenn/cis-557-projects-fall-2016-applicanttracking/wiki/Get-all-customs>
 * Update:  <https://github.com/cit-upenn/cis-557-projects-fall-2016-applicanttracking/wiki/Update-a-custom>
 * Schema:  <https://github.com/cit-upenn/cis-557-projects-fall-2016-applicanttracking/wiki/Customs-Endpoint-Schema>
