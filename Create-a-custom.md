@@ -62,4 +62,4 @@
 
 * **Sample Call:**
 
-  `curl -XPOST -H 'Content-Type: application/json' -H 'access-token: Oj213oDL5VZrili9kZz21g' -H 'client: 86KT-1rrcsusyUEJj7KdBQ' -H "uid: john@email.com" -H 'Token-Type: Bearer' -d '{"datatype": "json", "data": "{}", "user_id": 2}' 'https://young-waters-82488.herokuapp.com/api/v1/extracurriculars.json'`
+  `curl -XPOST -H 'Content-Type: application/json' -H 'access-token: Oj213oDL5VZrili9kZz21g' -H 'client: 86KT-1rrcsusyUEJj7KdBQ' -H "uid: john@email.com" -H 'Token-Type: Bearer' -d '{"datatype": "json", "data": "{}", "user_id": 2}' 'https://young-waters-82488.herokuapp.com/api/v1/customs.json'`
