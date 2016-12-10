@@ -71,6 +71,13 @@ Every endpoint is a single page in the wiki, described in the following topics:
 * Schema:  <https://github.com/cit-upenn/cis-557-projects-fall-2016-applicanttracking/wiki/Customs-Endpoint-Schema>
 
 ### Answers
+* Create:  <https://github.com/cit-upenn/cis-557-projects-fall-2016-applicanttracking/wiki/Create-an-answer>
+* Delete: <https://github.com/cit-upenn/cis-557-projects-fall-2016-applicanttracking/wiki/Delete-an-answer>
+* Get: <https://github.com/cit-upenn/cis-557-projects-fall-2016-applicanttracking/wiki/Get-a-specific-answer>
+* Get_for_type: <https://github.com/cit-upenn/cis-557-projects-fall-2016-applicanttracking/wiki/Get-all-answers-for-a-specific-type>
+* Get_for_user: <https://github.com/cit-upenn/cis-557-projects-fall-2016-applicanttracking/wiki/Get-all-answers-for-a-specific-user>
+* Get_all: <https://github.com/cit-upenn/cis-557-projects-fall-2016-applicanttracking/wiki/Get-all-answers>
+* Update:  <https://github.com/cit-upenn/cis-557-projects-fall-2016-applicanttracking/wiki/Update-an-answer>
 * Schema: <https://github.com/cit-upenn/cis-557-projects-fall-2016-applicanttracking/wiki/Answers-Endpoint-Schema>
 * Upload: <https://github.com/cit-upenn/cis-557-projects-fall-2016-applicanttracking/wiki/Upload-video>
 
