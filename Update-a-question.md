@@ -42,7 +42,7 @@
 ```
 {
     errors: {
-        "data": ["can't be blank"]
+        "question_type": ["can't be blank"]
     }
 }
 ```
