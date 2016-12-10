@@ -75,6 +75,12 @@ Every endpoint is a single page in the wiki, described in the following topics:
 * Upload: <https://github.com/cit-upenn/cis-557-projects-fall-2016-applicanttracking/wiki/Upload-video>
 
 ### Questions
+* Create:  <https://github.com/cit-upenn/cis-557-projects-fall-2016-applicanttracking/wiki/Create-a-question>
+* Delete: <https://github.com/cit-upenn/cis-557-projects-fall-2016-applicanttracking/wiki/Delete-a-question>
+* Get: <https://github.com/cit-upenn/cis-557-projects-fall-2016-applicanttracking/wiki/Get-a-specific-question>
+* Get_for_user: <https://github.com/cit-upenn/cis-557-projects-fall-2016-applicanttracking/wiki/Get-all-questions-for-a-specific-type>
+* Get_all: <https://github.com/cit-upenn/cis-557-projects-fall-2016-applicanttracking/wiki/Get-all-questions>
+* Update:  <https://github.com/cit-upenn/cis-557-projects-fall-2016-applicanttracking/wiki/Update-an-question>
 * Schema: <https://github.com/cit-upenn/cis-557-projects-fall-2016-applicanttracking/wiki/Questions-Endpoint-Schema>
 
 ### LinkedIn
