@@ -19,14 +19,14 @@
   * **Content:** 
 ```
 {
-    "id": 1,
-    "text_answer": "something"
-    "data_type": "text",
-    "question_id": 1,
-    "user_id": 2,
-    "created_at": "2016-11-06T20:35:39.354Z",
-    "updated_at": "2016-11-06T20:35:39.354Z",
-    "url": "http://localhost:3000/answers/1.json"
+    "id": 2,
+    "text_answer": "something",
+    "data_type": "something",
+    "question_id": 2,
+    "user_id": 1,
+    "created_at": "2016-12-10T23:24:11.913Z",
+    "updated_at": "2016-12-10T23:24:11.913Z",
+    "url": "http://localhost:3000/answers/2.json"
 }
 ```
 
