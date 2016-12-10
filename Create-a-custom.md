@@ -14,7 +14,7 @@
      * `{"Uid" => john@email.com}`
      * `{"Token-Type" => Bearer}`
   * **Request content:**
-NOTE: any space in string for data should be escaped.
+(*NOTE*: any space in string for data should be escaped.)
 ```
 {
     "datatype": "json",
