@@ -60,6 +60,15 @@ Every endpoint is a single page in the wiki, described in the following topics:
 * Update:  <https://github.com/cit-upenn/cis-557-projects-fall-2016-applicanttracking/wiki/Update-an-extracurricular>
 * Schema:  <https://github.com/cit-upenn/cis-557-projects-fall-2016-applicanttracking/wiki/Extracurriculars-Endpoint-Schema>
 
+### Custom
+* Create:  <https://github.com/cit-upenn/cis-557-projects-fall-2016-applicanttracking/wiki/Create-a-custom>
+* Delete: <https://github.com/cit-upenn/cis-557-projects-fall-2016-applicanttracking/wiki/Delete-a-custom>
+* Get: <https://github.com/cit-upenn/cis-557-projects-fall-2016-applicanttracking/wiki/Get-a-specific-custom>
+* Get_for_user: <https://github.com/cit-upenn/cis-557-projects-fall-2016-applicanttracking/wiki/Get-all-customs-for-a-specific-user>
+* Get_all: <https://github.com/cit-upenn/cis-557-projects-fall-2016-applicanttracking/wiki/Get-all-customs>
+* Update:  <https://github.com/cit-upenn/cis-557-projects-fall-2016-applicanttracking/wiki/Update-a-custom>
+* Schema:  <https://github.com/cit-upenn/cis-557-projects-fall-2016-applicanttracking/wiki/Customs-Endpoint-Schema>
+
 ### Answers
 * Schema: <https://github.com/cit-upenn/cis-557-projects-fall-2016-applicanttracking/wiki/Answers-Endpoint-Schema>
 * Upload: <https://github.com/cit-upenn/cis-557-projects-fall-2016-applicanttracking/wiki/Upload-video>
