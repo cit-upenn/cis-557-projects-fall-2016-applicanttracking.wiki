@@ -29,6 +29,15 @@
     "country": "USA",
     "zipcode": "12345",
     "submitted": false
+    "travel_score": "1.0",
+    "sport_score": "2.0",
+    "personal_projects_score": "0.5",
+    "voluntary_score": "0.5",
+    "achievements_score": "0.2",
+    "passion_score": "10.0",
+    "study_score": "8.0",
+    "work_score": "2.0",
+    "self_reflection_score": "3.0"
 }
 ```
 
@@ -53,15 +62,15 @@
     "updated_at": "2016-12-18T04:52:33.725Z",
     "submitted": false,
     "user_credential_id": null,
-    "travel_score": "0",
-    "sport_score": 0.0,
-    "personal_projects_score": 0.0,
-    "voluntary_score": 0.0,
-    "achievements_score": 0.0,
-    "passion_score": 0.0,
-    "study_score": 0.0,
-    "work_score": 0.0,
-    "self_reflection_score": 0.0
+    "travel_score": "1.0",
+    "sport_score": "2.0",
+    "personal_projects_score": "0.5",
+    "voluntary_score": "0.5",
+    "achievements_score": "0.2",
+    "passion_score": "10.0",
+    "study_score": "8.0",
+    "work_score": "2.0",
+    "self_reflection_score": "3.0"
 }
 ```
 
