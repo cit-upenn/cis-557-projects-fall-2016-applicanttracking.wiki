@@ -34,6 +34,16 @@
     "submitted": null,
     "created_at": "2016-11-06T20:08:45.758Z",
     "updated_at": "2016-11-06T20:08:45.758Z",
+    "user_credential_id": null,
+    "travel_score": "0",
+    "sport_score": 0.0,
+    "personal_projects_score": 0.0,
+    "voluntary_score": 0.0,
+    "achievements_score": 0.0,
+    "passion_score": 0.0,
+    "study_score": 0.0,
+    "work_score": 0.0,
+    "self_reflection_score": 0.0,
     "url": "http://cis557-chenjr95.c9users.io:8080/users/1.json"
 }
 ```
