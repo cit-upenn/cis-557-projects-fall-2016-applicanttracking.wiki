@@ -5,8 +5,8 @@ The wiki is mainly used for documentation of the API / endpoints of the backend.
 For the Server setup in Hamburg see <https://github.com/cit-upenn/cis-557-projects-fall-2016-applicanttracking/wiki/Server-Setup-Hamburg>
 
 ## Getting Started
-Create an API account <https://github.com/cit-upenn/cis-557-projects-fall-2016-applicanttracking/wiki/Register-for-API-Account>
-Login to API account
+* Create an API account <https://github.com/cit-upenn/cis-557-projects-fall-2016-applicanttracking/wiki/Register-for-API-Account>
+* Login to API account <https://github.com/cit-upenn/cis-557-projects-fall-2016-applicanttracking/wiki/Login-to-API-account>
 
 ## Structure
 Every endpoint is a single page in the wiki, described in the following topics:
