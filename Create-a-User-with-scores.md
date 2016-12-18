@@ -15,6 +15,7 @@
      * `{"Token-Type" => Bearer}`
  
   * **Request content:**
+  *  *Note: scores must be strings*
 ```
 {
     "first_name": "james",
