@@ -41,7 +41,17 @@
     "zipcode": "12345",
     "created_at": "2016-11-06T20:08:45.758Z",
     "updated_at": "2016-11-14T02:01:21.106Z",
-    "submitted": false
+    "submitted": false,
+    "user_credential_id": null,
+    "travel_score": "0",
+    "sport_score": 0.0,
+    "personal_projects_score": 0.0,
+    "voluntary_score": 0.0,
+    "achievements_score": 0.0,
+    "passion_score": 0.0,
+    "study_score": 0.0,
+    "work_score": 0.0,
+    "self_reflection_score": 0.0
 }
 ```
 
