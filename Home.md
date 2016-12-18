@@ -94,8 +94,5 @@ Every endpoint is a single page in the wiki, described in the following topics:
 * Update:  <https://github.com/cit-upenn/cis-557-projects-fall-2016-applicanttracking/wiki/Update-a-question>
 * Schema: <https://github.com/cit-upenn/cis-557-projects-fall-2016-applicanttracking/wiki/Questions-Endpoint-Schema>
 
-### LinkedIn
-* Schema: <https://github.com/cit-upenn/cis-557-projects-fall-2016-applicanttracking/wiki/LinkedIn-Endpoint-Schema>
-
 ### Admin
 * Schema: <https://github.com/cit-upenn/cis-557-projects-fall-2016-applicanttracking/wiki/Admin-Endpoint-Schema>
