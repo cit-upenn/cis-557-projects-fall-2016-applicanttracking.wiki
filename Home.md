@@ -18,6 +18,7 @@ Every endpoint is a single page in the wiki, described in the following topics:
 * Answer
 * Question
 * Admin
+* Custom
 
 ### User
 * Create:  <https://github.com/cit-upenn/cis-557-projects-fall-2016-applicanttracking/wiki/Create-a-user>
