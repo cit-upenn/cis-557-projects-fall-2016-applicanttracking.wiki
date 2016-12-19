@@ -17,7 +17,6 @@ Every endpoint is a single page in the wiki, described in the following topics:
 * Extracurricular
 * Answer
 * Question
-* LinkedIn
 * Admin
 
 ### User
