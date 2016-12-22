@@ -44,14 +44,5 @@
      * must be present
   * **email** 
      * must be present
-  * **street_address** 
-     * must be present
-  * **city** 
-     * must be present
-  * **state** 
-     * must be present
-  * **country** 
-     * must be present
-  * **zipcode** 
-     * must be present
+ 
   
